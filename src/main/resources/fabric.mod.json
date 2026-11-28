@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "speed-mine-plus",
+  "version": "${version}",
+  "name": "Speed Mine +",
+  "description": "Haste-based speed mining with per-block levels. Use the included Meteor config for best results. By catchingatom608.",
+  "authors": [
+    "catchingatom608"
+  ],
+  "contact": {
+    "sources": "https://github.com/catchingatom608/speed-mine-plus"
+  },
+  "icon": "assets/speed-mine-plus/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "meteor": [
+      "com.catchingatom608.speedmineplus.SpeedMinePlus"
+    ]
+  },
+  "mixins": [
+    "speed-mine-plus.mixins.json"
+  ],
+  "custom": {
+    "meteor-client:color": "35,200,120",
+    "modmenu": {
+      "parent": {
+        "id": "meteor-client"
+      }
+    }
+  },
+  "depends": {
+    "java": ">=21",
+    "minecraft": ["${mc_version}"],
+    "meteor-client": "*"
+  }
+}
